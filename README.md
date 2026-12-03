@@ -1,27 +1,19 @@
-<div align="center">
+# Olá me chamo Guilherme Augusto 👋
 
-# 👋 Olá, eu sou Guilherme Augusto!
-
-🎓 Engenharia de Software na UniEvangélica · 4º período
-
-[💼 LinkedIn](https://www.linkedin.com/in/guilherme-augusto-4a92aa347/)
-
-</div>
-
----
-
-### 👨‍💻 Sobre mim
+Sou estudante de Engenharia de Software na **UniEvangélica** · 4º período
 
 Busco uma oportunidade em TI para aplicar o que aprendo na faculdade
-e ganhar experiência desenvolvendo software.
+e ganhar experiência com desenvolvimento de software.
 
-### 🛠️ Tecnologias que já utilizei
+## 📌 Projeto em destaque
 
-☕ **Java** · 🐍 **Python** · ⚙️ **C** · 🐘 **PostgreSQL**
+| Projeto | Descrição | Status |
+| --- | --- | --- |
+| 🚚 **AutoFlow** | Aplicativo de gestão de fretes desenvolvido em equipe no Projeto Integrador. | 🚧 Em desenvolvimento |
 
-### 🚚 AutoFlow
+## 🛠️ Tecnologias que já utilizei
 
-Aplicativo de gestão de fretes que estou desenvolvendo em equipe
-no Projeto Integrador da faculdade.
+- **Linguagens:** Java, Python e C
+- **Banco de dados:** PostgreSQL
 
-🚧 **Em desenvolvimento**
+[💼 Meu LinkedIn](https://www.linkedin.com/in/guilherme-augusto-4a92aa347/)
